@@ -1,0 +1,84 @@
+{
+  "id": "com.vyropromo.app",
+  "name": "Vyro Promo",
+  "short_name": "Vyro",
+  "description": "Descubra promoções exclusivas, compare preços e aproveite as melhores ofertas em um só lugar.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#005bea",
+
+  "icons": [
+    {
+      "src": "/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "/images/screenshot1.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tela inicial"
+    },
+    {
+      "src": "/images/screenshot2.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Lista de produtos"
+    },
+    {
+      "src": "/images/screenshot3.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Detalhes do produto"
+    }
+  ],
+
+  "categories": ["shopping", "ofertas", "promoções", "comparador"],
+
+  "protocol_handlers": [
+    {
+      "protocol": "web+vyro",
+      "url": "/?q=%s"
+    }
+  ],
+
+  "related_applications": [],
+  "prefer_related_applications": false
+}
